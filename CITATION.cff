@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite this repository and the accompanying article."
+title: "VFSS/FEES artificial-intelligence scoping-review data"
+type: dataset
+version: 1.0.0
+date-released: 2026-08-16
+authors:
+  - family-names: Salman
+    given-names: Zane
+  - family-names: Salman
+    given-names: Samer
+  - family-names: Phadke
+    given-names: Rohan
+  - family-names: Tripuraneni
+    given-names: Isha
+  - family-names: Zeitouny
+    given-names: Ryan
+  - family-names: Refaei
+    given-names: Daliah
+  - family-names: Shatby
+    given-names: Anthony
+  - family-names: Tripuraneni
+    given-names: Ajay
+repository-code: "https://github.com/ZaneSalman/vfss-fees-ai-scoping-review-data"
+license: CC-BY-4.0
+keywords:
+  - dysphagia
+  - VFSS
+  - FEES
+  - artificial intelligence
+  - scoping review

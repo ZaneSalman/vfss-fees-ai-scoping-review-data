@@ -1,0 +1,10 @@
+DOI,Record 1,Record 2,Decision,Evidence basis
+10.1109/isbi45749.2020.9098510,NEW-R1-0019,NEW-R1-0020,Collapse,"Exact DOI, identical title/abstract, and matching source-document evidence; duplicate database records."
+10.1007/s00455-025-10864-w,NEW-R1-0030,NEW-R1-0123,Retain both,"One conference-supplement container DOI; distinct abstract titles, authors, and tasks."
+10.1007/s00455-021-10366-5,NEW-R1-0035,NEW-R1-0145,Retain both,Distinct companion abstracts from the same study/dataset; report-level mapping retains both and study-level mapping links them.
+10.1038/s41598-023-44802-3,NEW-R1-0063,NEW-R1-0064,Collapse,Exact DOI and near-identical title/abstract; one Scientific Reports article and the matching source-document evidence.
+10.1109/bhi62660.2024.10913922,NEW-R1-0078,NEW-R1-0079,Collapse,"Exact DOI, truncated/full versions of one title, identical report, and matching source-document evidence."
+10.1007/s00455-025-10828-0,NEW-R1-0117,NEW-R1-0230,Retain both,One conference-supplement container DOI; distinct titled abstracts describing different tasks.
+10.1007/s00455-024-10736-9,NEW-R1-0125,NEW-R1-0163,Retain both,One conference-supplement container DOI; distinct VFSS and FEES abstracts with different authors and analyses.
+10.1109/isbi56570.2024.10635369,NEW-R1-0459,NEW-R1-0460,Collapse,"Exact DOI, truncated/full versions of one ISBI title, and matching source-document evidence."
+10.1109/icip49359.2023.10222212,NEW-R1-0710,NEW-R1-0711,Collapse,"Exact DOI, truncated/full versions of one ICIP title, and matching source-document evidence."
