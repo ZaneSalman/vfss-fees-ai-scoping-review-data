@@ -22,6 +22,7 @@ authors:
   - family-names: Tripuraneni
     given-names: Ajay
 repository-code: "https://github.com/ZaneSalman/vfss-fees-ai-scoping-review-data"
+doi: "10.5281/zenodo.21971288"
 license: CC-BY-4.0
 keywords:
   - dysphagia

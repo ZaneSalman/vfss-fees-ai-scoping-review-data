@@ -25,7 +25,11 @@ Local filesystem paths, manuscript files, author contact details, and superseded
 
 ## Citation
 
-Please cite the accompanying journal article when available. Repository citation metadata are supplied in `CITATION.cff`.
+The versioned dataset is archived in Zenodo: https://doi.org/10.5281/zenodo.21971288.
+
+Salman Z, Salman S, Phadke R, Tripuraneni I, Zeitouny R, Refaei D, Shatby A, Tripuraneni A. *VFSS/FEES artificial-intelligence scoping-review data*. Version v1.0.0. Zenodo; 2026. doi:10.5281/zenodo.21971288.
+
+Please also cite the accompanying journal article when available. Machine-readable citation metadata are supplied in `CITATION.cff`.
 
 ## License
 
